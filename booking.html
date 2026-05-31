@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Booking - HealthyLife Community Clinic</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <div class="logo-wrap">
+    <div class="logo-badge" aria-label="HealthyLife clinic logo">HL</div>
+    <h1>HealthyLife Community Clinic</h1>
+  </div>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="register.html">Register</a>
+    <a href="login.html">Login</a>
+    <a href="doctors.html">Find Doctors</a>
+    <a href="booking.html">Booking</a>
+    <a href="accessibility.html">Accessibility</a>
+  </nav>
+</header>
+<main>
+<section class="hero"><div><span class="badge">Appointment Booking</span><h2>Schedule Your Visit</h2><p>Patients can book general consultations, vaccination appointments or telehealth sessions using a simple and accessible form.</p><div class="notice"><strong>Telehealth discount:</strong> Patients booking more than 3 telehealth sessions receive a 10% discount.</div><table class="price-table" aria-label="Service fee guide"><tr><th>Service</th><th>Estimated Fee</th></tr><tr><td>General Consultation</td><td>$65 - $85</td></tr><tr><td>Vaccination Booking</td><td>$30 - $50</td></tr><tr><td>Telehealth Appointment</td><td>$50 - $70</td></tr><tr><td>4+ Telehealth Sessions</td><td>10% discount</td></tr></table></div>
+<div class="card"><h3>Booking Form</h3><form action="confirmation.html"><label for="service">Select Service *</label><select id="service" required><option>General Consultation</option><option>Vaccination Booking</option><option>Telehealth Appointment</option></select><label for="doctor">Preferred Doctor *</label><select id="doctor" required><option>Dr. Sarah Lee - General Practitioner</option><option>Nurse Emily Brown - Vaccination Nurse</option><option>Dr. James Wilson - Telehealth Doctor</option></select><label for="date">Preferred Date *</label><input id="date" type="date" required /><label for="time">Preferred Time *</label><select id="time" required><option>9:00 AM - 9:20 AM</option><option>10:30 AM - 10:50 AM</option><option>12:00 PM - 12:20 PM</option><option>2:00 PM - 2:20 PM</option><option>4:00 PM - 4:20 PM</option></select><label for="sessions">Number of Telehealth Sessions</label><select id="sessions"><option>Not applicable</option><option>1 session</option><option>2 sessions</option><option>3 sessions</option><option>4 sessions - 10% discount applies</option><option>5 sessions - 10% discount applies</option></select><label for="notes">Accessibility or Family Notes</label><textarea id="notes" rows="4" placeholder="Example: wheelchair access, interpreter support, family appointment needs"></textarea><button class="button full" type="submit">Submit Booking Request</button></form></div></section>
+</main>
+<footer><p>© 2026 HealthyLife Community Clinic | Accessible, Ethical and Secure Healthcare Booking Prototype</p></footer>
+</body>
+</html>

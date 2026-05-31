@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Joining Fee Payment - HealthyLife Community Clinic</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <div class="logo-wrap">
+    <div class="logo-badge" aria-label="HealthyLife clinic logo">HL</div>
+    <h1>HealthyLife Community Clinic</h1>
+  </div>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="register.html">Register</a>
+    <a href="login.html">Login</a>
+    <a href="doctors.html">Find Doctors</a>
+    <a href="booking.html">Booking</a>
+    <a href="accessibility.html">Accessibility</a>
+  </nav>
+</header>
+<main>
+<section class="hero">
+  <div>
+    <span class="badge">Secure Payment</span>
+    <h2>Pay Joining Fee</h2>
+    <p>A small one-time joining fee of $10 is required for new patient registration. This page is a prototype only and does not process real payments.</p>
+    <div class="notice"><strong>Privacy notice:</strong> Payment details are displayed only to demonstrate secure UX design. Real payment data should be encrypted and handled through a trusted payment provider.</div>
+  </div>
+  <div class="card">
+    <h3>Joining Fee: $10</h3>
+    <form action="login.html">
+      <label for="cardname">Cardholder Name *</label><input id="cardname" type="text" placeholder="Name on card" required />
+      <label for="card">Credit Card Number *</label><input id="card" type="text" placeholder="1234 5678 9012 3456" required />
+      <label for="expiry">Expiry Date *</label><input id="expiry" type="text" placeholder="MM/YY" required />
+      <label for="cvv">CVV *</label><input id="cvv" type="password" placeholder="123" required />
+      <div class="checkbox-row"><input id="paymentconsent" type="checkbox" required /><label for="paymentconsent" style="margin:0;font-weight:normal;">I understand this is a secure payment step for the $10 joining fee.</label></div>
+      <button class="button full" type="submit">Pay $10 and Continue to Login</button>
+    </form>
+  </div>
+</section>
+</main>
+<footer><p>© 2026 HealthyLife Community Clinic | Accessible, Ethical and Secure Healthcare Booking Prototype</p></footer>
+</body>
+</html>

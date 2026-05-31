@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Login - HealthyLife Community Clinic</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <div class="logo-wrap">
+    <div class="logo-badge" aria-label="HealthyLife clinic logo">HL</div>
+    <h1>HealthyLife Community Clinic</h1>
+  </div>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="register.html">Register</a>
+    <a href="login.html">Login</a>
+    <a href="doctors.html">Find Doctors</a>
+    <a href="booking.html">Booking</a>
+    <a href="accessibility.html">Accessibility</a>
+  </nav>
+</header>
+<main>
+<section class="hero">
+  <div><span class="badge">Existing Patient Login</span><h2>Login to Your Account</h2><p>Existing patients can log in to search for doctors, manage appointments and book services quickly.</p><p>Security questions improve account protection if the user forgets their password.</p></div>
+  <div class="card"><h3>Patient Login</h3><form action="doctors.html"><label for="loginemail">Email Address *</label><input id="loginemail" type="email" placeholder="Enter your registered email" required /><label for="loginpass">Password *</label><input id="loginpass" type="password" placeholder="Enter your password" required /><label for="security">Security Question</label><select id="security"><option>What was the name of your first school?</option><option>What is your mother's maiden name?</option><option>What city were you born in?</option></select><label for="securityanswer">Security Answer</label><input id="securityanswer" type="text" placeholder="Answer if account verification is needed" /><button class="button full" type="submit">Login and Find Doctors</button><a class="button secondary full" href="register.html">Create New Account</a></form></div>
+</section>
+</main>
+<footer><p>© 2026 HealthyLife Community Clinic | Accessible, Ethical and Secure Healthcare Booking Prototype</p></footer>
+</body>
+</html>

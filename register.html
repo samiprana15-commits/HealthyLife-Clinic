@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Patient Registration - HealthyLife Community Clinic</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <div class="logo-wrap">
+    <div class="logo-badge" aria-label="HealthyLife clinic logo">HL</div>
+    <h1>HealthyLife Community Clinic</h1>
+  </div>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="register.html">Register</a>
+    <a href="login.html">Login</a>
+    <a href="doctors.html">Find Doctors</a>
+    <a href="booking.html">Booking</a>
+    <a href="accessibility.html">Accessibility</a>
+  </nav>
+</header>
+<main>
+<section class="hero">
+  <div>
+    <span class="badge">New Patient Registration</span>
+    <h2>Create Your Patient Account</h2>
+    <p>New patients can register by entering essential details, creating a secure password and giving consent for safe storage of patient information.</p>
+    <div class="fee-box"><strong>Next step:</strong> After registration, patients continue to a separate $10 joining fee payment page.</div>
+  </div>
+  <div class="card">
+    <h3>Registration Form</h3>
+    <form action="payment.html">
+      <label for="fullname">Full Name *</label><input id="fullname" type="text" placeholder="Example: Maria Johnson" required />
+      <label for="age">Age *</label><input id="age" type="number" placeholder="Example: 65" required />
+      <label for="contact">Contact Number *</label><input id="contact" type="tel" placeholder="Example: 0400 000 000" required />
+      <label for="email">Email Address *</label><input id="email" type="email" placeholder="Example: patient@email.com" required />
+      <label for="emergency">Emergency Contact *</label><input id="emergency" type="tel" placeholder="Emergency contact number" required />
+      <label for="password">Create Password *</label><input id="password" type="password" placeholder="Create a strong password" required />
+      <label for="question">Security Question *</label><select id="question" required><option>What was the name of your first school?</option><option>What is your mother's maiden name?</option><option>What city were you born in?</option></select>
+      <label for="answer">Security Answer *</label><input id="answer" type="text" placeholder="Enter your answer" required />
+      <div class="checkbox-row"><input id="consent" type="checkbox" required /><label for="consent" style="margin:0;font-weight:normal;">I consent to HealthyLife Community Clinic securely storing my patient details for appointment and healthcare communication.</label></div>
+      <div class="checkbox-row"><input id="tips" type="checkbox" /><label for="tips" style="margin:0;font-weight:normal;">I would like to receive health tips and appointment reminders.</label></div>
+      <button class="button full" type="submit">Continue to Payment</button>
+    </form>
+  </div>
+</section>
+</main>
+<footer><p>© 2026 HealthyLife Community Clinic | Accessible, Ethical and Secure Healthcare Booking Prototype</p></footer>
+</body>
+</html>
